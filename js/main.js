@@ -3,20 +3,28 @@
 // Products, About, Impact, Artisan Story
 // ========================================
 
-// EXACT Product Data from Excel
+// Product Data — each product maps to its real photo folder in /images.
+// `images` is the gallery (first entry is the lead shot shown on the card);
+// `image` mirrors images[0] for the cart, search results and quick view.
 const products = [
     {
         id: 1,
-        name: "EcoWeave Laptop Tote",
+        name: "EcoWeave Laptop Bag",
         category: "tote",
-        categoryLabel: "Tote Bag",
+        categoryLabel: "Laptop Bag",
         code: "GYPL-LB-001",
         price: 1550,
         originalPrice: 1850,
         discount: "-16%",
-        desc: "Crafted from upcycled waste plastic and handwoven by skilled women artisans, the EcoWeave Laptop Tote represents a new life for discarded materials. Combining durability with contemporary design, it is ideal for work, travel, and everyday use. The bag offers a unique blend of sustainability, functionality, and style, making it a conscious choice for modern professionals. Every purchase supports circular design practices and contributes to creating livelihood opportunities for women artisans while reducing plastic waste.",
+        desc: "Crafted from upcycled waste plastic and handwoven by skilled women artisans, the EcoWeave Laptop Bag represents a new life for discarded materials. Combining durability with contemporary design, it is ideal for work, travel, and everyday use. The bag offers a unique blend of sustainability, functionality, and style, making it a conscious choice for modern professionals. Every purchase supports circular design practices and contributes to creating livelihood opportunities for women artisans while reducing plastic waste.",
         badge: "BESTSELLER",
-        image: "images/tote1.jpg"
+        image: "images/Laptop%20bag/3.png",
+        images: [
+            "images/Laptop%20bag/3.png",
+            "images/Laptop%20bag/4.png",
+            "images/Laptop%20bag/5.png",
+            "images/Laptop%20bag/2.jpg"
+        ]
     },
     {
         id: 2,
@@ -29,7 +37,11 @@ const products = [
         discount: "-20%",
         desc: "Crafted from upcycled waste plastic and handcrafted by women artisans, the Revive Mini Sling is a compact everyday companion designed for style and functionality. Lightweight, durable, and easy to carry, it is perfect for keeping essentials close while on the move. Its contemporary woven texture and sustainable craftsmanship make it a conscious fashion choice for modern lifestyles.",
         badge: "HOT",
-        image: "images/crossbody1.jpg"
+        image: "images/Small%20sling%20bag%20plastic/sling.png",
+        images: [
+            "images/Small%20sling%20bag%20plastic/sling.png",
+            "images/Small%20sling%20bag%20plastic/Sling%20bag.png"
+        ]
     },
     {
         id: 3,
@@ -42,7 +54,12 @@ const products = [
         discount: "-20%",
         desc: "Crafted from upcycled waste plastic and handcrafted by women artisans, the Revive Mini Sling is a compact everyday companion designed for style and functionality. Lightweight, durable, and easy to carry, it is perfect for keeping essentials close while on the move. Its contemporary woven texture and sustainable craftsmanship make it a conscious fashion choice for modern lifestyles.",
         badge: null,
-        image: "images/crossbody2.jpg"
+        image: "images/small%20sling%20bag%20plastic%20blue/1.png",
+        images: [
+            "images/small%20sling%20bag%20plastic%20blue/1.png",
+            "images/small%20sling%20bag%20plastic%20blue/2.png",
+            "images/small%20sling%20bag%20plastic%20blue/3.png"
+        ]
     },
     {
         id: 4,
@@ -55,7 +72,13 @@ const products = [
         discount: "-17%",
         desc: "Designed for modern professionals, the Renew Work Tote combines elegance, functionality, and sustainability. Crafted from upcycled waste plastic and handcrafted by women artisans, this spacious tote comfortably carries your laptop, documents, water bottle, and daily essentials. Its timeless silhouette, durable construction, and sophisticated woven texture make it perfect for work, travel, and everyday use. A statement piece that blends conscious living with contemporary style.",
         badge: "POPULAR",
-        image: "images/tote2.jpg"
+        image: "images/Big%20tote%20bag/2.png",
+        images: [
+            "images/Big%20tote%20bag/2.png",
+            "images/Big%20tote%20bag/1.png",
+            "images/Big%20tote%20bag/3.png",
+            "images/Big%20tote%20bag/4.png"
+        ]
     },
     {
         id: 5,
@@ -66,9 +89,14 @@ const products = [
         price: 1350,
         originalPrice: 1600,
         discount: "-16%",
-        desc: "A structured sling bag crafted from upcycled materials by women artisans. Compact yet spacious enough for daily essentials.",
+        desc: "A structured box sling handwoven from upcycled paper by women artisans. Carried by its top handle or worn crossbody with the detachable strap, it is compact yet spacious enough for your daily essentials — a versatile, conscious companion for outings and travel.",
         badge: "NEW",
-        image: "images/crossbody3.jpg"
+        image: "images/Sling%20bag%20paper/1.png",
+        images: [
+            "images/Sling%20bag%20paper/1.png",
+            "images/Sling%20bag%20paper/2.png",
+            "images/Sling%20bag%20paper/3.png"
+        ]
     },
     {
         id: 6,
@@ -79,9 +107,15 @@ const products = [
         price: 1370,
         originalPrice: 1650,
         discount: "-17%",
-        desc: "Crafted from upcycled waste plastic and handcrafted by women artisans, the Terra Explorer Backpack is designed for everyday adventures and travel. Spacious, durable, and lightweight, it offers ample room for your essentials while maintaining a sleek and contemporary look. Whether you're commuting, exploring a new city, or heading out for a weekend getaway, this backpack combines functionality, comfort, and conscious design, allowing you to carry more while leaving a lighter footprint on the planet.",
+        desc: "Crafted from upcycled waste plastic and handcrafted by women artisans, the Echo Journey Backpack is designed for everyday adventures and travel. Spacious, durable, and lightweight, it offers ample room for your essentials while maintaining a sleek and contemporary look. Whether you're commuting, exploring a new city, or heading out for a weekend getaway, this backpack combines functionality, comfort, and conscious design, allowing you to carry more while leaving a lighter footprint on the planet.",
         badge: "HOT",
-        image: "images/backpack1.jpg"
+        image: "images/Bag%20pack/3.png",
+        images: [
+            "images/Bag%20pack/3.png",
+            "images/Bag%20pack/4.png",
+            "images/Bag%20pack/2.png",
+            "images/Bag%20pack/1.jpg"
+        ]
     },
     {
         id: 7,
@@ -92,9 +126,14 @@ const products = [
         price: 1470,
         originalPrice: 1750,
         discount: "-16%",
-        desc: "Crafted from upcycled paper bags and handcrafted by skilled women artisans, the Revive Everyday Backpack is designed for conscious individuals who appreciate both sustainability and premium craftsmanship. Featuring a clean silhouette, a front pocket for quick-access essentials, and a dedicated tablet compartment inside, it offers practicality without compromising on style. Lightweight, durable, and thoughtfully designed, it makes a meaningful gift for those who value eco-conscious living and timeless design.",
+        desc: "Crafted from upcycled paper and handcrafted by skilled women artisans, the Revive Everyday Backpack is designed for conscious individuals who appreciate both sustainability and premium craftsmanship. Featuring a clean silhouette, a front pocket for quick-access essentials, and a dedicated inner compartment, it offers practicality without compromising on style. Lightweight, durable, and thoughtfully designed, it makes a meaningful gift for those who value eco-conscious living and timeless design.",
         badge: null,
-        image: "images/backpack2.jpg"
+        image: "images/Bag%20pack/7.png",
+        images: [
+            "images/Bag%20pack/7.png",
+            "images/Bag%20pack/5.png",
+            "images/Bag%20pack/6.png"
+        ]
     },
     {
         id: 8,
@@ -107,7 +146,12 @@ const products = [
         discount: "-15%",
         desc: "Crafted from upcycled materials and handcrafted by women artisans, the Nova Convertible Backpack is designed for versatility and everyday convenience. This compact bag effortlessly transforms from a backpack into a sling, adapting to your needs and style. Perfect for children and adults alike, it offers a lightweight and practical way to carry daily essentials. Its playful design, premium craftsmanship, and multifunctional use make it an ideal companion for travel, outings, and everyday adventures.",
         badge: "NEW",
-        image: "images/backpack3.jpg"
+        image: "images/small%20back%20pack/1.png",
+        images: [
+            "images/small%20back%20pack/1.png",
+            "images/small%20back%20pack/2.png",
+            "images/small%20back%20pack/3.png"
+        ]
     },
     {
         id: 9,
@@ -118,22 +162,63 @@ const products = [
         price: 1350,
         originalPrice: 1600,
         discount: "-16%",
-        desc: "The Indigo Echo Box Sling is a refined blend of sustainability and timeless style. Crafted from upcycled paper and naturally dyed in indigo, this structured bag can be carried by its handle or worn as a sling for added versatility. Its compact yet spacious design comfortably holds everyday essentials, making it perfect for casual outings, travel, or special occasions. Handcrafted by women artisans, it is a statement piece for those who appreciate conscious luxury and distinctive craftsmanship.",
+        desc: "The Indigo Echo Box Sling is a refined blend of sustainability and timeless style. Crafted from upcycled newspaper and naturally dyed in indigo, this structured bag can be carried by its handle or worn as a sling for added versatility. Its compact yet spacious design comfortably holds everyday essentials, making it perfect for casual outings, travel, or special occasions. Handcrafted by women artisans, it is a statement piece for those who appreciate conscious luxury and distinctive craftsmanship.",
         badge: "PREMIUM",
-        image: "images/clutch1.jpg"
+        image: "images/Sling%20bag%20paper/Box%20sling.png",
+        images: [
+            "images/Sling%20bag%20paper/Box%20sling.png"
+        ]
     },
     {
         id: 10,
-        name: "Nova Mini Purse",
-        category: "purse",
-        categoryLabel: "Hand Purse",
-        code: "GYP-HP-001",
-        price: 700,
-        originalPrice: 850,
-        discount: "-18%",
-        desc: "The Nova Mini Purse is a compact and elegant accessory designed for those who prefer to travel light. Handcrafted by women artisans from upcycled materials, it offers just enough space for your phone, cards, cash, keys, and eyewear. Designed with versatility in mind, it can be carried as a chic handbag or worn as a sling using the detachable strap. Its timeless design, lightweight feel, and sustainable craftsmanship make it a perfect companion for everyday outings and special occasions.",
+        name: "Woven Wallet",
+        category: "accessory",
+        categoryLabel: "Accessory",
+        code: "GYP-WL-001",
+        price: 350,
+        originalPrice: 450,
+        discount: "-22%",
+        desc: "Handwoven from upcycled newspaper by women artisans, the Woven Wallet is a slim, functional everyday essential that fits comfortably in your pocket without adding bulk. Every weave tells a story of sustainability and skilled craftsmanship — a conscious little companion for those who appreciate craftsmanship, sustainability, and timeless style.",
+        badge: "NEW",
+        image: "images/Wallet/Gayami%20Posts_20260720_222240_0000.png",
+        images: [
+            "images/Wallet/Gayami%20Posts_20260720_222240_0000.png"
+        ]
+    },
+    {
+        id: 11,
+        name: "Passport & Card Holder",
+        category: "accessory",
+        categoryLabel: "Accessory",
+        code: "GYP-PC-001",
+        price: 550,
+        originalPrice: 700,
+        discount: "-21%",
+        desc: "A thoughtfully designed travel companion, the Passport & Card Holder keeps your passport, cards, and cash neatly organised in one place. Handwoven from upcycled newspaper and finished with a durable snap closure, it blends practical organisation with conscious craftsmanship — the perfect sustainable pick for the mindful traveller.",
         badge: null,
-        image: "images/clutch2.jpg"
+        image: "images/Passport%20and%20card%20holder/1.png",
+        images: [
+            "images/Passport%20and%20card%20holder/1.png",
+            "images/Passport%20and%20card%20holder/3.png",
+            "images/Passport%20and%20card%20holder/2.png",
+            "images/Passport%20and%20card%20holder/4.png"
+        ]
+    },
+    {
+        id: 12,
+        name: "Journey Journal",
+        category: "accessory",
+        categoryLabel: "Accessory",
+        code: "GYP-DY-001",
+        price: 500,
+        originalPrice: 650,
+        discount: "-23%",
+        desc: "Journal your journey with a diary wrapped in a handwoven upcycled newspaper cover, crafted by women artisans. Each cover is one of a kind, giving discarded paper a beautiful second life. Thoughtfully made and refillable-friendly, it is a meaningful gift for writers, dreamers, and anyone who values conscious, handcrafted design.",
+        badge: "NEW",
+        image: "images/diary/1.jpg",
+        images: [
+            "images/diary/1.jpg"
+        ]
     }
 ];
 
@@ -179,6 +264,9 @@ function renderCatalog() {
                         <button class="overlay-btn" onclick="addToCart(${product.id})">
                             <i class="fas fa-shopping-bag"></i> Add to Bag
                         </button>
+                        <button class="overlay-btn ghost" onclick="openQuickView(${product.id})">
+                            <i class="far fa-eye"></i> Quick View
+                        </button>
                         <button class="overlay-btn wishlist" onclick="toggleWishlist(this)">
                             <i class="far fa-heart"></i>
                         </button>
@@ -187,7 +275,7 @@ function renderCatalog() {
                 </div>
                 <div class="catalog-info">
                     <p class="catalog-category">${product.categoryLabel}</p>
-                    <h3 class="catalog-name">${product.name}</h3>
+                    <h3 class="catalog-name" onclick="openQuickView(${product.id})">${product.name}</h3>
                     <p class="catalog-code">${product.code}</p>
                     <p class="catalog-desc">${product.desc}</p>
                     <div class="catalog-price">
@@ -273,15 +361,34 @@ function openQuickView(productId) {
     const modal = document.getElementById('quickViewModal');
     const body = document.getElementById('modalBody');
 
+    // Gallery: fall back to the single lead image if no images[] is present.
+    const gallery = (product.images && product.images.length) ? product.images : [product.image];
+    const thumbs = gallery.length > 1 ? `
+        <div class="modal-thumbs">
+            ${gallery.map((src, i) => `
+                <button class="modal-thumb ${i === 0 ? 'active' : ''}" onclick="changeModalImage('${src}', this)">
+                    <img src="${src}" alt="${product.name} view ${i + 1}" onerror="this.src='images/tote1.jpg'">
+                </button>
+            `).join('')}
+        </div>` : '';
+
+    const hasDiscount = product.originalPrice && product.originalPrice > product.price;
+
     body.innerHTML = `
-        <div class="modal-image">
-            <img src="${product.image}" alt="${product.name}" onerror="this.src='images/tote1.jpg'">
+        <div class="modal-gallery">
+            <div class="modal-image">
+                <img id="modalMainImg" src="${gallery[0]}" alt="${product.name}" onerror="this.src='images/tote1.jpg'">
+            </div>
+            ${thumbs}
         </div>
         <div class="modal-details">
             <p class="modal-category">${product.categoryLabel}</p>
             <h2>${product.name}</h2>
             <p class="modal-code">${product.code}</p>
-            <div class="modal-price">Rs.${product.price.toLocaleString()}/-</div>
+            <div class="modal-price">
+                Rs.${product.price.toLocaleString()}/-
+                ${hasDiscount ? `<span class="modal-price-old">Rs.${product.originalPrice.toLocaleString()}/-</span><span class="modal-price-off">${product.discount}</span>` : ''}
+            </div>
             <p class="modal-desc">${product.desc}</p>
             <div class="modal-actions">
                 <button class="btn btn-primary" onclick="addToCart(${product.id}); closeQuickView();">
@@ -296,6 +403,14 @@ function openQuickView(productId) {
 
     modal.classList.add('open');
     document.body.style.overflow = 'hidden';
+}
+
+// Swap the main quick-view image when a thumbnail is clicked
+function changeModalImage(src, thumbBtn) {
+    const main = document.getElementById('modalMainImg');
+    if (main) main.src = src;
+    document.querySelectorAll('.modal-thumb').forEach(t => t.classList.remove('active'));
+    if (thumbBtn) thumbBtn.classList.add('active');
 }
 
 function closeQuickView() {

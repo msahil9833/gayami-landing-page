@@ -1022,6 +1022,28 @@ img { max-width: 100%; display: block; object-fit: cover; }
     transform: translateY(0) scale(1.05);
 }
 
+.overlay-btn.ghost {
+    background: transparent;
+    color: var(--white);
+    border: 1.5px solid rgba(255, 255, 255, 0.75);
+    box-shadow: none;
+}
+
+.overlay-btn.ghost:hover {
+    background: var(--white);
+    color: var(--navy);
+    border-color: var(--white);
+}
+
+.catalog-name {
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.catalog-name:hover {
+    color: var(--blue);
+}
+
 .catalog-badge {
     position: absolute;
     top: 18px;
@@ -1761,16 +1783,77 @@ img { max-width: 100%; display: block; object-fit: cover; }
     padding: 40px;
 }
 
+.modal-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
 .modal-image {
     border-radius: 20px;
     overflow: hidden;
     background: linear-gradient(135deg, #f0ece4, #e8e4dc);
+    aspect-ratio: 4 / 5;
 }
 
 .modal-image img {
     width: 100%;
     height: 100%;
+    object-fit: contain;
+}
+
+.modal-thumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.modal-thumb {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 0;
+    border: 2px solid transparent;
+    background: linear-gradient(135deg, #f0ece4, #e8e4dc);
+    transition: var(--transition);
+    opacity: 0.75;
+}
+
+.modal-thumb img {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
+}
+
+.modal-thumb:hover {
+    opacity: 1;
+}
+
+.modal-thumb.active {
+    border-color: var(--gold);
+    opacity: 1;
+}
+
+.modal-price-old {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-light);
+    text-decoration: line-through;
+    margin-left: 12px;
+}
+
+.modal-price-off {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--navy);
+    background: var(--gold);
+    padding: 3px 10px;
+    border-radius: 50px;
+    margin-left: 10px;
+    vertical-align: middle;
 }
 
 .modal-details h2 {
